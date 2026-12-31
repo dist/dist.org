@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" id="top" class="wing">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111229">
+<title>Vietnam · Violet’s Wing at Sơn Đoòng | DIST.org</title>
+<link rel="canonical" href="https://dist.org/vietnam/">
+<meta name="description" content="Follow Violet into a fictional outpost in Vietnam’s Sơn Đoòng cave. See the Golden Bridge in rain and at golden hour, then try the trade desk in Hải Phòng.">
+<meta property="og:title" content="Vietnam · Violet’s Wing | DIST.org">
+<meta property="og:description" content="A violet feather leads to a hidden room in Sơn Đoòng. Read Violet’s field notes in English or Vietnamese and whistle twice at the door.">
+<meta property="og:url" content="https://dist.org/vietnam/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://dist.org/vietnam/assets/wing.webp">
+<meta property="og:image:alt" content="Violet looks across the forest to a fictional outpost in Sơn Đoòng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/space.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/wing.webp" as="image">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<link rel="stylesheet" href="bridge.css">
+<script defer src="bridge.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="dc" viewBox="0 0 825 410"><path d="M52 65C94 39 163 35 216 54C280 77 319 134 319 205C319 282 274 338 211 357C153 375 90 369 49 341M672 65C632 39 563 35 510 54C443 77 401 133 401 205C401 281 448 337 511 357C566 375 626 369 664 341" stroke-width="74"/><circle cx="766" cy="356" r="40" fill="var(--accent)" stroke="none"/></symbol>
+<symbol id="wing" viewBox="0 0 28 24"><path d="M2 19C6 5 9 12 26 3c-2 8-9 9-16 10m12-3c-2 6-7 7-14 7m10-2c-2 5-7 6-13 6"/></symbol>
+<symbol id="ship" viewBox="0 0 24 24"><path d="m4 17-2-6 10-4 10 4-2 6M6 9V4h12v5M12 4V2m0 6v8M2 20q2 2 5 0 2-2 5 0 3 2 5 0 2-2 5 0"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.6a1 1 0 0 1 1.5-.85l13 8.4a1 1 0 0 1 0 1.7l-13 8.4a1 1 0 0 1-1.5-.85Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="flag" viewBox="0 0 36 24"><rect width="36" height="24" fill="#ed272d" rx="1.5"/><path d="m18 4.8 1.62 4.98h5.22l-4.23 3.07 1.62 4.97L18 14.75l-4.23 3.07 1.62-4.97-4.23-3.07h5.22Z" fill="#ffec45"/></symbol>
+</svg>
+<main>
+<section class="cover" aria-labelledby="title">
+<div class="scene"><img src="assets/port.webp" alt="" fetchpriority="low"><img src="assets/wing.webp" alt="" fetchpriority="high"></div>
+<header>
+<a class="brand" href="/" aria-label="DIST.org home"><svg><use href="#dc"/></svg>DIST.ORG</a>
+<nav id="nav">
+<a href="#desk" class="port" data-vi="Giao thương">Trade desk</a>
+<a href="#lair" class="cave" data-vi="Hang Sơn Đoòng">Sơn Đoòng</a>
+<button class="port" data-brief data-vi="Hồ sơ lô hàng">Shipment brief</button>
+<button class="cave" data-show data-vi="Nhật ký">Field notes</button>
+<a href="#golden-bridge" data-vi="Cầu Vàng">Golden Bridge</a>
+<button data-about data-vi="Giới thiệu">About</button>
+</nav>
+<div class="prefs">
+<button id="language" aria-label="Switch to Vietnamese"><span lang="en">EN</span><i></i><span lang="vi">VI</span></button>
+<button id="switch"><svg class="port"><use href="#wing"/></svg><svg class="cave"><use href="#ship"/></svg><span class="port">Violet’s Wing</span><span class="cave" data-vi="Giao thương">Trade desk</span></button>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i></button>
+</div>
+</header>
+<div class="intro">
+<div class="label eyebrow port"><svg><use href="#flag"/></svg><span data-vi="Xuất nhập khẩu · Ví dụ minh họa">Import &amp; export · Simulation</span></div>
+<div class="label eyebrow cave"><svg><use href="#wing"/></svg><span data-vi="Việt Nam · Truyện hư cấu">Vietnam · A work of fiction</span></div>
+<h1 id="title"><span class="port" data-vi="Việt Nam">Vietnam</span><span class="cave"><em>Violet’s</em> Wing</span><b>.</b></h1>
+<p class="port" data-vi="Từ cà phê đến linh kiện máy, hãy lên kế hoạch cho một lô hàng đi hoặc đến Việt Nam.">From coffee to machine parts, plan a shipment into or out of Vietnam.</p>
+<p class="cave" data-vi="Dưới tán rừng là một khu rừng khác. Trên vách hang, ai đó đã để đèn chờ Violet.">Below the forest, another forest. And high in the rock, someone left a light on for Violet.</p>
+<div class="actions">
+<a class="primary port" href="#desk"><span data-vi="Khám phá">Explore trade</span><svg class="se"><use href="#arrow"/></svg></a>
+<a class="primary cave" href="#lair"><span data-vi="Vào căn cứ">Enter the lair</span><svg class="se"><use href="#arrow"/></svg></a>
+<button data-show class="watch"><span class="circle"><svg><use href="#play"/></svg></span><span class="port" data-vi="Xem mặt hàng">View goods</span><span class="cave" data-vi="Xem câu chuyện">Play story</span></button>
+</div>
+</div>
+<div class="footline label">
+<a class="scroll port" href="#desk"><svg class="down"><use href="#arrow"/></svg><span data-vi="Giao thương">Trade desk</span></a>
+<a class="scroll cave" href="#lair"><svg class="down"><use href="#arrow"/></svg><span data-vi="Đi xuống">Descend</span></a>
+<div class="place"><svg><use href="#pin"/></svg><span class="port" data-vi="Hải Phòng, Việt Nam">Hải Phòng, Vietnam</span><span class="cave" data-vi="Sơn Đoòng, Việt Nam">Sơn Đoòng, Vietnam</span><i></i><time></time></div>
+<button id="view" aria-label="View artwork"><svg><use href="#expand"/></svg></button>
+</div>
+</section>
+<section id="desk" class="page port">
+<div class="label"><span class="dot"></span><span data-vi="Giao thương · Ví dụ minh họa">Trade desk · Sample shipments</span></div>
+<div class="row"><h2 data-vi="Bạn muốn gửi gì?">What’s moving?</h2>
+<div class="tabs"><button data-flow="0" aria-pressed="true" data-vi="Xuất từ Việt Nam">From Vietnam</button><button data-flow="1" aria-pressed="false" data-vi="Nhập vào Việt Nam">To Vietnam</button></div></div>
+<div class="goods" aria-live="polite"></div>
+<div class="custom"><h3 data-vi="Mặt hàng khác?">Something else?</h3><button class="primary" data-brief><span data-vi="Tạo hồ sơ lô hàng">Build a shipment brief</span><svg class="ne"><use href="#arrow"/></svg></button></div>
+</section>
+<section id="lair" class="page cave">
+<div class="feature"><div class="print story q2"></div><div>
+<div class="label"><span class="dot"></span><span data-vi="Avengually · Căn cứ bí mật">Avengually · The lair</span></div>
+<h2 data-vi="Một cánh riêng.">A wing of her own.</h2>
+<p data-vi="Ở Sơn Đoòng, ánh sáng tràn qua vòm hang bị sập và nuôi cả một khu rừng. Khu rừng ấy có thật. Còn căn cứ DIST CORP trên vách đá thì chỉ có trong câu chuyện của Violet.">At Sơn Đoòng, sunlight pours through a break in the ceiling and feeds a forest. The forest is real. The DIST CORP hideout tucked into the cliff belongs to Violet’s story.</p>
+<button class="inline" data-show><span data-vi="Đọc nhật ký của Violet">Read Violet’s field notes</span> <svg><use href="#arrow"/></svg></button>
+</div></div>
+<div class="custom"><div><h3 data-vi="Cửa khóa rồi à?">Door locked?</h3><p id="secret" aria-live="polite"></p></div><button class="primary" id="knock"><svg><use href="#wing"/></svg><span></span></button></div>
+</section>
+<section id="golden-bridge" aria-labelledby="bridge-title">
+  <span id="golden-hour" aria-hidden="true"></span>
+  <div class="bridge-views">
+    <img src="assets/bridge-rain.webp" alt="Two giant hands hold the wet curve of the Golden Bridge above the forest as visitors walk under bright umbrellas." loading="lazy" width="1672" height="941">
+    <img src="assets/bridge-gold.webp" alt="Sunlight spills over the mountains and turns the bridge gold between two giant hands." loading="lazy" width="1672" height="941" aria-hidden="true">
+  </div>
+  <div class="bridge-tools">
+    <a href="#top"><svg class="north" aria-hidden="true"><use href="#arrow"/></svg>Violet’s Wing</a>
+    <button id="bridge-language" aria-label="Switch to Vietnamese"><span lang="en">EN</span><i></i><span lang="vi">VI</span></button>
+    <button id="bridge-expand" aria-label="View full illustration"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+  </div>
+  <div class="bridge-copy">
+    <div class="label"><span class="bridge-line"></span><span data-vi="Cầu Vàng · Bà Nà">Cầu Vàng · Golden Bridge</span></div>
+    <h2 id="bridge-title"><em data-vi="Đôi tay">Hands</em> <span data-vi="giữa trời">in the sky</span><b>.</b></h2>
+    <p data-vi="Hôm chúng tôi đến, trời mưa. Chúng tôi đã chứng kiến một kỳ tích do con người tạo nên. Cứ ngỡ chỉ cần vươn tay là có thể chạm đến Chúa.">It rained the day we went. We witnessed a miracle of man. It felt like we could reach up and touch God.</p>
+    <div class="bridge-choices" role="group" aria-label="Choose a view">
+      <button type="button" data-view="rain" aria-pressed="true">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 15a4.4 4.4 0 0 1 1.1-8.7 6.2 6.2 0 0 1 11.8 1.8 3.6 3.6 0 0 1 1 7M9 14l-2 4m6-4-3 7m7-7-2 4"/></svg>
+        <span><strong data-vi="Ngày ấy">The day we went</strong><small data-vi="Trời mưa">Rain</small></span>
+      </button>
+      <button type="button" data-view="gold" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 3v4M2.5 7.5l2.7 2.7m16.3-2.7-2.7 2.7M6.5 21h11"/></svg>
+        <span><strong data-vi="Hẹn lần sau">Maybe next time</strong><small data-vi="Giờ vàng">Golden hour</small></span>
+      </button>
+    </div>
+  </div>
+  <div class="bridge-place">
+    <a href="https://vietnam.travel/things-to-do/explore-ba-na-hills/"><svg aria-hidden="true"><use href="#pin"/></svg><span data-vi="Bà Nà, Đà Nẵng">Bà Nà Hills, Đà Nẵng</span> ↗</a>
+    <span data-vi="Tranh minh họa">Illustration</span>
+  </div>
+</section>
+
+</main>
+<footer><a href="/" class="brand"><svg><use href="#dc"/></svg>DIST.ORG</a>
+<a href="/library/#vietnam" data-vi="Thư viện dự án">Project library</a><a id="back" href="#top"><span data-vi="Về đầu trang">Back to top</span> ↑</a></footer>
+
+<dialog id="about" aria-labelledby="aboutTitle"><button class="circle x" data-close><svg><use href="#close"/></svg></button>
+<div class="inset"><div class="label"><span class="dot"></span>DIST.ORG</div>
+<h2 id="aboutTitle" data-vi="Việt Nam">Vietnam</h2>
+<p data-vi="Trong câu chuyện minh họa của DIST.org, Violet đi theo một chiếc lông vũ tím đến căn cứ bí mật của bố. Hang Sơn Đoòng có thật. Căn cứ ấy chỉ có trong truyện.">In this illustrated story from DIST.org, Violet follows a purple feather to her dad’s secret outpost. Sơn Đoòng is a real cave. The outpost exists only in the story.</p>
+<p data-vi="Tại cảng Hải Phòng, bạn có thể tập lập hồ sơ xuất nhập khẩu với các lô hàng giả định. Trang web không nhận đơn hàng hay đặt chỗ vận chuyển.">At the Hải Phòng trade desk, practice planning imports and exports with fictional shipments. The site takes no orders or freight bookings.</p>
+<p data-vi="Bạn có thể tải bản nháp về thiết bị của mình. Trang web không gửi thông tin bạn nhập cho DIST.">You can download a draft to your device. The details you enter stay in your browser and never go to DIST.</p>
+<p data-vi="Hai bức tranh Cầu Vàng gợi lại ngày chúng tôi đến Bà Nà trong mưa và hình dung lần trở lại vào giờ vàng.">Two illustrations of the Golden Bridge at Bà Nà Hills recall our rainy visit and imagine a return at golden hour.</p>
+<div class="links"><a class="inline" href="/library/" data-vi="Thư viện dự án">Project library</a><a class="inline" href="https://oxalisadventure.com/the-bbc-returns-to-film-son-doong-cave-for-planet-earth-3/" data-vi="Tìm hiểu Sơn Đoòng ↗">The real Sơn Đoòng ↗</a></div></div></dialog>
+
+<dialog id="brief" aria-labelledby="briefTitle"><button class="circle x" data-close><svg><use href="#close"/></svg></button>
+<form class="inset" autocomplete="off" method="dialog">
+<div class="label"><span class="dot"></span>DIST CORP</div>
+<h2 id="briefTitle" data-vi="Hồ sơ lô hàng">Shipment brief</h2>
+<div class="fields">
+<label class="wide"><span data-vi="Hướng vận chuyển">Direction</span><select name="flow"><option value="0" data-vi="Xuất từ Việt Nam">Export from Vietnam</option><option value="1" data-vi="Nhập vào Việt Nam">Import to Vietnam</option></select></label>
+<label><span data-vi="Mặt hàng">Goods</span><input name="item" required maxlength="110" pattern=".*\S.*"></label>
+<label><span data-vi="Số lượng và đơn vị">Quantity and unit</span><input name="qty" required maxlength="70" pattern=".*\S.*"></label>
+<label><span data-vi="Nơi gửi">Origin</span><input name="origin" required maxlength="100" pattern=".*\S.*"></label>
+<label><span data-vi="Nơi nhận">Destination</span><input name="destination" required maxlength="100" pattern=".*\S.*"></label>
+<label class="wide"><span data-vi="Ngày giao hàng mong muốn (nếu có)">Target delivery date (optional)</span><input name="date" type="date"></label>
+<label class="wide"><span data-vi="Quy cách, đóng gói và câu hỏi (nếu có)">Specifications, packing and questions (optional)</span><textarea name="notes" maxlength="1800" rows="3"></textarea></label>
+</div>
+<p class="small" data-vi="Chỉ lưu bản nháp trên thiết bị. Không gửi yêu cầu hoặc đặt hàng.">Local draft only. Nothing is submitted or booked.</p>
+<div class="end"><button class="primary" type="submit"><span data-vi="Tải tệp văn bản">Download brief</span><svg class="down"><use href="#arrow"/></svg></button><button class="inline" type="button" id="clearDraft" data-vi="Xóa nội dung">Clear draft</button></div>
+<output role="status"></output>
+</form></dialog>
+
+<dialog id="reader" aria-labelledby="chapter"><button class="circle x" data-close><svg><use href="#close"/></svg></button>
+<div id="frame"><div class="print"></div></div>
+<div class="slide"><div class="label" id="episode"></div><div aria-live="polite"><h2 id="chapter"></h2><p id="caption"></p></div><button class="inline" id="use"></button>
+<div class="controls"><button class="circle" id="prev"><svg class="west"><use href="#arrow"/></svg></button><button class="circle" id="run"><svg><use href="#pause"/></svg></button><button class="circle" id="next"><svg><use href="#arrow"/></svg></button><div class="bars"></div><span id="count"></span></div></div>
+</dialog>
+<dialog id="art"><button class="circle x" data-close><svg><use href="#close"/></svg></button><img alt=""></dialog>
+</body></html>

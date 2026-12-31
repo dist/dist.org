@@ -1,0 +1,25 @@
+name: "Share an observation"
+description: "Tell us what happened when you tried the site."
+body:
+  - type: markdown
+    attributes:
+      value: "Use sample inputs. Omit personal information, passwords and private links."
+  - type: input
+    id: page
+    attributes:
+      label: Public page
+      placeholder: "https://dist.org/local-power/#grid"
+    validations:
+      required: true
+  - type: textarea
+    id: field0
+    attributes:
+      label: "What did you try?"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "What did you notice?"
+    validations:
+      required: true

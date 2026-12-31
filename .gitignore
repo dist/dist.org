@@ -1,0 +1,16 @@
+# Local-only files
+.env
+.env.*
+*.pem
+*.key
+*.bak
+*.log
+*.tmp
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
+/*.zip
+/review/
+/private/
+/backups/

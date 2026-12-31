@@ -1,0 +1,96 @@
+/* Use the existing DIST typography and shell. Scope the reading palette to this feature. */
+.birdie {--accent:#e2c6ff;--paper:#fbf6ff;--gold:#ffd59c}
+.b-hero .program-title {padding-block:clamp(168px,13.1vw,246px) clamp(75px,7vw,144px)}
+.b-hero picture:after {background:linear-gradient(90deg,#070b19fb 0,#0a0b20dc 23%,#0c0b2544 43%,transparent 58%),linear-gradient(180deg,#06081cde 0%,#0e0b2330 19%,transparent 41%,transparent 77%,#07091eda)}
+.b-hero img {object-position:60% 48%}
+.b-hero h1 {font-size:clamp(45px,5.2vw,94px);letter-spacing:-.058em}
+.b-hero .program-title p {max-width:min(36vw,36ch)}
+.b-hero .actions {gap:clamp(18px,2vw,32px)}
+.b-hero .kicker {letter-spacing:.105em}
+.birdie .jump .wrap {justify-content:space-between;max-width:945px}
+.birdie .jump a:last-child {margin-left:0}
+.birdie .jump {background:#100f24}
+.book {padding-block:clamp(55px,5.6vw,108px);background:radial-gradient(ellipse at 22% 63%,#44274075,transparent 58%),var(--ground)}
+.book-heading,.turn,.book-bottom {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.book-heading {margin-bottom:clamp(24px,3vw,51px)}
+.book-heading h2 {margin:13px 0 0}
+.turn button,.book-bottom button {display:inline-flex;justify-content:center;align-items:center;min-height:48px;gap:10px;padding-inline:18px;border:1px solid #ffffff55;border-radius:40px;line-height:1.25;font-weight:600;font-size:16px}
+.turn [data-prev] {width:48px;padding:0}
+.turn [data-next] {background:var(--accent);color:var(--dark);min-width:170px}
+.turn button:disabled,.book-bottom button:disabled {opacity:.35;cursor:default}
+.turn button:enabled:hover,.book-bottom button:enabled:hover {background:#fff;color:var(--dark)}
+.page-number {font-size:18px;font-variant-numeric:tabular-nums;color:#dbd5ea}
+.book-bottom {display:none}
+.story-leaf {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(38px,6vw,92px)}
+.story-leaf+.story-leaf {margin-top:45px}
+.paged .story-leaf+.story-leaf {margin-top:0}
+.story-leaf img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 16px 45px #03041057}
+.book-pages {position:relative}
+.speaker {display:block;margin:0 0 6px;font-size:clamp(13px,.98vw,17px);font-weight:600;letter-spacing:.09em;line-height:1.4;color:var(--gold);text-transform:uppercase}
+.teen .speaker {color:#92ebe0}
+.adult .speaker {color:var(--accent)}
+.dialogue p {margin:0;color:var(--paper);font:400 clamp(24px,2.05vw,37px)/1.25 Georgia,serif;letter-spacing:-.025em;text-wrap:pretty}
+.dialogue p.narration {font:400 clamp(17px,1.31vw,22px)/1.6 "Segoe UI",system-ui,sans-serif;letter-spacing:0;color:#cbd0df}
+.dialogue p+p {margin-top:clamp(18px,1.7vw,32px)}
+.book-caption {margin-top:25px;font-size:15px;line-height:1.5;color:var(--muted)}
+.screen {clip-path:inset(50%);position:absolute;white-space:nowrap;width:1px;height:1px;overflow:hidden}
+.birdie .process {background:linear-gradient(120deg,#1a1731,#0e152d)}
+.birdie .process h3 {margin:0}
+.birdie .reflection .questions {margin:0}
+.birdie .finish {background:linear-gradient(105deg,#27172b,#12132c)}
+.birdie .finish .more {white-space:normal}
+.birdie details p {padding-right:8px}
+@media(min-width:761px) and (max-width:1060px) {
+  .b-hero .program-title {min-height:535px;padding-block:148px 80px}
+  .b-hero img {object-position:45% center}
+  .b-hero picture:after {background:linear-gradient(90deg,#080b1efa,#090b2099 38%,transparent 68%),linear-gradient(#09091ce0,transparent 36%,transparent 60%,#07081aea)}
+  .b-hero h1 {font-size:5.45vw}
+  .b-hero .program-title p {font-size:17px;max-width:37vw}
+  .b-hero .actions {gap:15px}
+  .b-hero .btn.primary {font-size:15px;padding-inline:17px;gap:7px}
+  .b-hero .more {font-size:15px;gap:5px}
+  .b-hero .kicker {font-size:12px}
+  .story-leaf {gap:32px;grid-template-columns:1fr 1fr}
+  .dialogue p {font-size:22px}
+  .dialogue p+p {margin-top:15px}
+}
+@media(max-width:760px){
+  .b-hero img {object-position:98% center}
+  .b-hero .program-title {padding-block:114px clamp(260px,68vw,430px)}
+  .b-hero .program-title p {max-width:40ch}
+  .b-hero .program-title h1 {font-size:clamp(38px,10.2vw,66px)}
+  .b-hero .program-title .kicker {font-size:11px;letter-spacing:.075em}
+  .b-hero picture {height:clamp(276px,72vw,464px)}
+  .b-hero picture:after {background:linear-gradient(var(--ground),#060a1730 24%,transparent 45%,transparent 75%,#060a17cc)}
+  .birdie .jump .wrap {gap:0 18px;justify-content:flex-start}
+  .birdie .jump a {padding-block:10px}
+  .book-heading {margin-bottom:19px}
+  .book-heading h2 {font-size:32px;margin-top:8px}
+  .turn button {display:none}
+  .story-leaf {grid-template-columns:1fr;gap:20px}
+  .story-leaf img {aspect-ratio:1.55;max-height:320px;border-radius:14px;object-position:50% 41%}
+  .dialogue p {font-size:clamp(21px,5.8vw,26px)}
+  .dialogue p.narration {font-size:16px;line-height:1.45}
+  .dialogue p+p {margin-top:14px}
+  .speaker {font-size:12px;margin-bottom:3px}
+  .book-bottom {display:flex;gap:6px;margin-top:23px}
+  .book-bottom button {font-size:15px;padding:10px 15px;gap:8px}
+  .book-caption {font-size:14px;margin-top:18px}
+  .book {padding-block:32px 46px}
+  .page-number {font-size:16px}
+}
+@media(max-width:385px){
+  .b-hero .program-title {padding-block:103px 231px}
+  .b-hero .program-title .kicker {font-size:10px;letter-spacing:.045em}
+  .b-hero .program-title p {font-size:16px}
+  .b-hero .actions {gap:15px}
+  .b-hero picture {height:245px}
+  .b-hero .actions .more .i {display:none}
+  .book-bottom button {font-size:14px;padding-inline:11px}
+  .book-heading .kicker {font-size:11px}
+}
+@media print {
+  .book .story-leaf[hidden], .book .story-leaf {display:grid!important;break-inside:avoid;margin-bottom:30px}
+  .turn,.book-bottom,.mast,.jump,.actions,footer {display:none!important}
+}
+

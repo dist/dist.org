@@ -1,0 +1,31 @@
+name: "Propose an experiment"
+description: "Suggest one change and a measurable test."
+body:
+  - type: markdown
+    attributes:
+      value: "Use sample inputs. Omit personal information, passwords and private links."
+  - type: input
+    id: page
+    attributes:
+      label: Public page
+      placeholder: "https://dist.org/local-power/#grid"
+    validations:
+      required: true
+  - type: textarea
+    id: field0
+    attributes:
+      label: "What question would you like to answer?"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "How does it work today?"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "What would you change and how would you measure it?"
+    validations:
+      required: true

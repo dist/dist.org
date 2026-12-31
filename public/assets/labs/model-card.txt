@@ -1,0 +1,28 @@
+DIST Bit 0.1.0    /    First experimental release
+
+Three small language models trained from scratch on original synthetic English examples.
+Each is a two-layer causal Transformer with 64 features, 4 attention heads, a 24-token
+window and one packed sign bit for every learned weight, including input and output
+matrices. Activations, scores and latent training parameters use higher precision.
+These are task-specific prototypes. They cannot answer general questions.
+
+Request routing
+89,600 learned bits. Trained on 2,564 short requests. Correct on 38 of 40 held-out
+synthetic examples. It confused a garden request with repair and crate reuse with
+fabrication. A person should confirm the team.
+
+Material labels
+84,864 learned bits. Trained on 2,280 short descriptions. Correct on 46 of 48
+held-out synthetic examples. The other two went to review. Input is text only.
+A label cannot confirm composition, condition, safety or local recycling eligibility.
+
+Research questions
+79,232 learned bits. Trained on 1,032 questions with 120 withheld combinations.
+Mean next-word cross-entropy on those combinations was 0.519 nats. The model samples
+from a small learned vocabulary. It can repeat phrases or propose a weak question.
+
+The test sets are small and overlap in vocabulary with training. They do not measure
+performance on real community requests. The two classification functions abstain if
+all words are unknown or the highest softmax score is below 0.70. Scores are uncalibrated.
+Only the last 22 words are kept. Use simple English and review all outputs.
+No machines, facilities or physical processes are controlled by this kit.

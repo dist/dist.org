@@ -1,0 +1,37 @@
+name: "Report a problem"
+description: "Describe a reproducible problem on a public page."
+body:
+  - type: markdown
+    attributes:
+      value: "Use sample inputs. Omit personal information, passwords and private links."
+  - type: input
+    id: page
+    attributes:
+      label: Public page
+      placeholder: "https://dist.org/local-power/#grid"
+    validations:
+      required: true
+  - type: textarea
+    id: field0
+    attributes:
+      label: "Browser, device and screen size"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "Actual result"
+    validations:
+      required: true
