@@ -2,6 +2,23 @@
 
 [Releases](https://github.com/dist/dist.org/releases) · [Development log](docs/project/DEVLOG.md) · [Release feed](https://github.com/dist/dist.org/releases.atom)
 
+## [1.1.0](https://github.com/dist/dist.org/releases/tag/v1.1.0) · 31 December 2026
+
+### Added
+
+- [Local nuclear power](https://dist.org/local-power/#microreactors) with targets for project launch in 2028–2029 and first power in 2031–2036.
+- [Research notes](https://dist.org/local-power/#research) on three real projects, an explanation of criticality and four modeled electricity costs for Nome, Alaska.
+
+### Changed
+
+- The full site archive also includes [The Understanding](https://dist.org/understanding/), six linked stories, experiments and a film.
+- Linked the timeline from the homepage and made the library searchable by company and design name.
+- Clarified that one plant in the grid can represent several generators.
+
+### Verified
+
+Checked 15 viewport widths, keyboard controls, library searches and both experiments. The [release manifest](docs/releases/v1.1.0.sha256) covers all 120 public files.
+
 ## [1.0.0](https://github.com/dist/dist.org/releases/tag/v1.0.0) · 31 December 2026
 
 ### Added

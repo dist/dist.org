@@ -177,3 +177,74 @@ input[type=range] { width:100%; accent-color:#c3a5ff; height:36px; cursor:pointe
   .dc-intro :is(.dc-link,.dc-primary) { font-size:13px }
   .experiment { --gutter:15px }
 }
+
+/* Local nuclear power */
+#microreactors { border-bottom:1px solid var(--dc-edge); background:linear-gradient(#0e0f1e,transparent 38%) }
+.mr-opening,.mr-study { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(38px,6vw,105px); align-items:center }
+.mr-opening h2 { margin-bottom:24px }
+.mr-opening>div p { max-width:47ch; color:#d3d7e6; font-size:clamp(18px,1.42vw,23px) }
+.mr-opening strong { color:#fff; white-space:nowrap }
+.mr-opening p+p,.mr-opening .dc-link,.mr-study p+p { margin-top:1em }
+.mr-opening .dc-icon { fill:none; stroke:currentColor; stroke-width:1.8 }
+#microreactors figure { margin:0; border:1px solid #383b5a; padding:clamp(21px,2.45vw,42px); border-radius:20px; background:#101327 }
+#microreactors .mr-orbit { background:radial-gradient(ellipse at 10% 25%,#12385794,transparent 49%),radial-gradient(ellipse at 94% 18%,#38225480,transparent 50%),#101327 }
+#microreactors figcaption,.mr-projects small {
+  text-transform:uppercase; letter-spacing:.1em; font-size:clamp(12px,.94vw,15px); font-weight:600; color:var(--ice)
+}
+#microreactors figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px }
+#microreactors figcaption span { color:#c6cce3 }
+.mr-sky { display:block; width:100%; margin:7px auto 0; max-height:215px }
+#microreactors ol { list-style:none; margin:0; padding:0 }
+.mr-dates { display:grid; grid-template-columns:1fr 1fr; gap:clamp(18px,2vw,35px) }
+.mr-dates li { color:var(--ice); border-top:2px solid; padding-top:15px }
+.mr-dates li+li { color:var(--tone) }
+.mr-dates b { display:block; font:700 clamp(32px,2.95vw,54px)/1.1 DCDisplay,sans-serif; letter-spacing:-.02em }
+.mr-dates span { display:block; color:#fff; font-size:clamp(18px,1.42vw,23px); margin:6px 0; font-weight:600 }
+#microreactors figure p { font-size:clamp(15px,1.12vw,18px); line-height:1.5 }
+#microreactors .mr-aside { font:550 clamp(16px,1.22vw,20px)/1.5 DCBody,sans-serif; color:#ffb49e; margin-top:26px; text-align:center }
+#microreactors .mr-conditions { border-left:2px solid var(--tone); padding-left:1.3em; margin:clamp(35px,4.8vw,80px) 0; max-width:100ch }
+#research { padding-top:clamp(38px,4.8vw,80px); border-top:1px solid var(--dc-edge) }
+#research h3 { text-wrap:balance; margin-bottom:18px }
+#research>p,.mr-lab p { max-width:80ch }
+#research a { display:inline-block; color:var(--ice); font-weight:550; text-decoration:underline; text-decoration-color:#86e3f880; text-underline-offset:4px }
+#research a:hover,#research summary:hover { color:white }
+.mr-projects { margin:clamp(30px,3vw,52px) 0 0 }
+.mr-projects>div { display:grid; grid-template-columns:1fr 2fr .85fr; gap:3vw; align-items:start; border-top:1px solid var(--dc-edge); padding:30px 0 }
+.mr-projects dt { font-size:clamp(22px,1.8vw,30px); font-weight:600; line-height:1.22; letter-spacing:-.035em }
+.mr-projects small { display:block; color:var(--tone); margin-bottom:10px; letter-spacing:.065em }
+.mr-projects dt span { display:block; color:#dfe3f6 }
+.mr-projects dd { margin:0; color:var(--dc-secondary); font:400 clamp(17px,1.24vw,20px)/1.58 "Segoe UI",system-ui,sans-serif }
+.mr-projects .mr-sources { display:grid; justify-items:start; gap:12px; font:inherit }
+.mr-lab { border-block:1px solid var(--dc-edge) }
+.mr-lab summary { padding:23px 0; color:#dac3ff; cursor:pointer; font-weight:600; font-size:clamp(17px,1.36vw,22px) }
+.mr-lab[open] { padding-bottom:27px }
+.mr-lab a,.mr-study a { margin-top:18px }
+.mr-study { margin-top:clamp(50px,5vw,90px) }
+.mr-study li { display:grid; grid-template-columns:auto max-content; gap:8px 1em; align-items:baseline; margin-block:23px; font-size:clamp(16px,1.2vw,20px) }
+.mr-study b { font-size:1.18em; color:#ceb2ff; font-variant-numeric:tabular-nums }
+.mr-study li:last-child b { color:var(--ice) }
+.mr-study i { grid-column:1/-1; height:7px; border-radius:3px; background:linear-gradient(to right,var(--tone) var(--level),#282e46 var(--level)) }
+.mr-study li:last-child i { --tone:var(--ice) }
+@media(max-width:960px) {
+  .mr-opening,.mr-study { grid-template-columns:1fr; gap:30px }
+  .mr-opening>div p { max-width:65ch }
+  .mr-opening h2 br { display:none }
+  .mr-projects>div { grid-template-columns:1fr 2fr; gap:18px 3vw }
+  .mr-projects .mr-sources { grid-column:2; display:flex; flex-wrap:wrap; gap:15px 24px }
+  .mr-dates b { font-size:clamp(32px,5.5vw,44px) }
+}
+@media(max-width:680px) {
+  #microreactors .dc-tag { font-size:11px; letter-spacing:.08em }
+  .mr-projects>div { display:block; padding:25px 0 }
+  .mr-projects dt span { display:inline }
+  .mr-projects dd { margin-top:14px }
+}
+@media(max-width:510px) {
+  .mr-dates { grid-template-columns:1fr; gap:23px }
+  .mr-dates li { display:grid; grid-template-columns:auto auto; align-items:baseline; gap:8px; padding-top:12px }
+  .mr-dates p { grid-column:1/-1 }
+  .mr-dates span { margin:0; text-align:right; font-size:16px }
+  .mr-dates b { font-size:clamp(24px,6.7vw,31px) }
+  #microreactors figure { padding:18px }
+  #microreactors figcaption { font-size:11px; letter-spacing:.06em }
+}
