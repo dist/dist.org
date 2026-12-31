@@ -1,0 +1,33 @@
+.seven{--tone:#ffd67a;--cta:#6741d1;--accent:#513096}
+.collection .seven .spread{background:#0b182c;min-height:clamp(520px,49vw,920px)}
+.collection .seven .spread h1{font-size:clamp(54px,6.9vw,132px)}
+.collection .seven .spread .dc-cover{inset:0 0 0 auto;width:57%;object-position:center 56%;mask-image:linear-gradient(90deg,transparent,#000 19%)}
+.collection .seven .spread:after{background:linear-gradient(180deg,#050c1daf,transparent 24%),linear-gradient(90deg,#09112680,transparent 58%)}
+.seven .reading:first-child .prose p:last-child{font:inherit;letter-spacing:inherit;color:inherit}
+.seven .prose p:last-child em{font-size:1.08em}
+#bakery{position:static;padding-top:20px}
+#bakery fieldset{border:0;padding:0;margin:20px 0 8px;display:flex;flex-wrap:wrap;column-gap:18px}
+#bakery legend{padding:0;font-weight:620}
+#bakery label{display:flex;align-items:center;gap:7px;cursor:pointer;min-height:44px}
+#bakery input{margin:0;width:18px;height:18px;color-scheme:light;accent-color:var(--accent);cursor:pointer}
+#bakery .till{border-block:1px solid #c9c1dd;padding:16px 0;margin:5px 0 18px}
+#bakery dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 12px}
+#bakery dt{font:600 13px/1.25 DCBody,Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em}
+#bakery dd{margin:2px 0 0;color:var(--accent);font:800 48px/1 DCDisplay,Impact,sans-serif}
+#bakery .till p{font:420 20px/1.36 Story,Georgia,serif;min-height:4.1em;text-wrap:pretty}
+#bakery:has([value="early"]:checked) .late,#bakery:has([value="late"]:checked) .early{display:none}
+@media (min-width:851px) and (min-height:810px){#bakery{position:sticky;top:5vh}}
+@media (min-width:701px) and (max-width:1000px){
+ .collection .seven .spread{min-height:460px}
+ .collection .seven .spread .dc-cover{width:55%;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+ .collection .seven .spread .dc-actions{flex-direction:column;align-items:start;gap:8px}
+}
+@media (max-width:700px){
+ .collection .seven .spread{min-height:auto;background:#070810;--art:min(95vw,500px)}
+ .collection .seven .spread .dc-cover,.collection .seven .spread:after{width:100%;top:52px;height:var(--art);mask-image:none;object-position:50% 50%}
+ .collection .seven .spread:after{background:linear-gradient(#0708108a,transparent 19%,transparent 84%,#070810)}
+ .collection .seven .spread .dc-intro{padding-top:calc(var(--art) + 68px)}
+ .collection .seven .spread h1{font-size:14.25vw}
+ .collection .seven .spread .dc-tag{font-size:10px;gap:7px}
+}
+@media print{.collection .seven .spread{min-height:0;background:white}}

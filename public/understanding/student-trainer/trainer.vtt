@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.360 --> 00:00:03.500
+I’m Bro. Ross, your UGLY Student Trainer.
+
+00:00:03.780 --> 00:00:06.280
+Today, we’re gonna paint the back of the canvas.
+
+00:00:07.560 --> 00:00:08.900
+You’re watching a video.
+
+00:00:09.080 --> 00:00:10.820
+Somebody mentions a NASA article.
+
+00:00:10.950 --> 00:00:12.510
+You say, “Pull that up.”
+
+00:00:12.640 --> 00:00:14.180
+Now, what’s “that”?
+
+00:00:14.340 --> 00:00:16.760
+Well, the video player has an API.
+
+00:00:17.070 --> 00:00:18.910
+That’s how we ask it what’s on screen.
+
+00:00:19.060 --> 00:00:20.960
+We get the time and the caption.
+
+00:00:21.140 --> 00:00:22.120
+There’s our title.
+
+00:00:22.320 --> 00:00:24.290
+Now, how do we find the article?
+
+00:00:24.510 --> 00:00:27.420
+MCP gives us a common way to call tools.
+
+00:00:27.660 --> 00:00:30.130
+We give your library’s search tool just the title.
+
+00:00:30.380 --> 00:00:33.030
+It checks your access, then calls the library’s own API.
+
+00:00:33.300 --> 00:00:36.270
+And there’s our article, right alongside the video.
+
+00:00:36.530 --> 00:00:38.600
+Let’s tie that sentence to the time we saved.
+
+00:00:38.820 --> 00:00:41.340
+Tap it, and we’re back at eight seconds.
+
+00:00:42.390 --> 00:00:44.310
+There. We didn’t lose our place.
+
+00:00:45.320 --> 00:00:47.760
+[whispers] Now, where the hell’s my brush?
+
+00:00:48.560 --> 00:00:51.800
+[brush strokes]
